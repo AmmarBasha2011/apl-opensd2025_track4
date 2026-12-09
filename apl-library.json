@@ -1,20 +1,20 @@
 {
-  "name": "opensd2025_track4",
-  "package": "opensd2025_track4",
-  "version": "1.0.0",
-  "title": "مكتبة opensd2025_track4 — مكتبة sdypy_template_project للغة APL للغة APL",
-  "description": "مكتبة sdypy_template_project للغة APL. كلمات عربية للغة APL تلف حزمة sdypy_template_project.",
-  "entry": "opensd2025_track4_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "opensd2025_track4"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opensd2025_track4"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opensd2025_track4"
+ "name": "opensd2025_track4",
+ "package": "opensd2025_track4",
+ "version": "1.0.0",
+ "title": "مكتبة opensd2025_track4 للغة APL",
+ "description": "مكتبة sdypy_template_project للغة APL. كلمات عربية للغة APL تلف حزمة sdypy_template_project.",
+ "entry": "opensd2025_track4_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "opensd2025_track4"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opensd2025_track4"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opensd2025_track4"
 }
